@@ -1,15 +1,17 @@
+# 👋 Hi, I'm Rohan Yadav
+
 <h1 align="center">Hi 👋, I'm Rohan Yadav</h1>
 
 <h3 align="center">
-Full Stack Developer • MERN Stack Developer • React • Redux Toolkit • TypeScript
+MERN Stack Developer • DSA & MERN Trainer • Problem Solver • AI Enthusiast
 </h3>
 
 <p align="center">
-Building scalable, modern and high-performance web applications.
+Building web applications, solving problems, and sharing knowledge.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;React+%7C+Redux+Toolkit+%7C+TypeScript;Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+Kubernetes+%7C+AWS;800%2B+DSA+Problems+Solved;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=900&lines=MERN+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+TypeScript;DSA+with+Java;MERN+Stack+%26+DSA+Trainer;800%2B+Coding+Problems+Solved;Exploring+AI+%26+Modern+Technologies;Always+Learning+%2C+Building+%26+Growing" />
 </p>
 
 <p align="center">
@@ -22,135 +24,112 @@ Building scalable, modern and high-performance web applications.
 
 # 🚀 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 Passionate about Full Stack Web Development
-- 🧠 Solved **800+ DSA Problems**
-- 🌱 Currently learning **Docker, Kubernetes, AWS & System Design**
-- 🚀 Building scalable MERN applications
-- 🤝 Open to Software Engineering Opportunities
-- ⚡ Believe in **Learn → Build → Improve → Repeat**
+- 🎓 B.Tech Computer Science & Engineering Student.
+- 💻 MERN Stack Developer passionate about building modern web applications.
+- 👨‍🏫 MERN Stack & DSA Trainer, helping learners strengthen their development and problem-solving skills.
+- 🧠 Solved **800+ DSA problems** across LeetCode, HackerRank & GeeksforGeeks.
+- ☕ Practicing Data Structures & Algorithms using Java.
+- 🤖 Exploring Artificial Intelligence and its practical applications.
+- 🌱 Continuously improving my development skills and computer science fundamentals.
+- 🚀 Interested in building practical, scalable and user-focused applications.
+
+> **Learn → Build → Solve → Share → Grow**
 
 ---
 
-# 🔥 Current Focus
+# 🔥 What I Do
 
-- 💼 Full Stack Development
-- ☁️ Cloud Computing
-- 🐳 Docker
-- ☸ Kubernetes
-- ⚙️ Backend Development
-- 📈 Open Source Contributions
+- 🌐 Full Stack Web Development using MERN.
+- 🧠 Data Structures & Algorithms with Java.
+- 👨‍🏫 Teaching, mentoring and sharing technical knowledge.
+- 🤖 Exploring AI-powered applications and technologies.
+- ⚙️ Backend development, REST APIs and database management.
+- 📚 Strengthening core Computer Science fundamentals.
 
 ---
 
 # 💻 Tech Stack
 
-## 🚀 Languages
+## 🚀 Programming Languages
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,c,js,ts"/>
-
+<img src="https://skillicons.dev/icons?i=java,js,ts,c"/>
 </p>
 
----
-
-## 🎨 Frontend
+## 🎨 Frontend Development
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind,bootstrap"/>
-
 </p>
 
----
-
-## ⚙ Backend
+## ⚙️ Backend Development
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
-
 </p>
 
----
-
-## ☁️ Cloud & DevOps
+## 🤖 AI & Exploring Technologies
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws"/>
-
+<img src="https://skillicons.dev/icons?i=python,github"/>
 </p>
 
----
-
-## 🛠 Tools
+## 🛠️ Developer Tools
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse,idea"/>
-
 </p>
+
+## 📚 Computer Science Fundamentals
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Database Management Systems (DBMS)
+- Operating Systems (OS)
+- Computer Networks (CN)
 
 ---
 
 # 🚀 Featured Projects
 
-## 💼 Job Portal (MERN Stack)
+## 💼 Job Portal – MERN Stack
 
-A modern full-stack Job Portal where recruiters and candidates can connect.
+A full-stack job portal designed to connect recruiters and job seekers through a user-friendly platform.
 
-### ✨ Features
-
+**Features:**
 - 🔐 JWT Authentication
-- 👤 Recruiter & Candidate Login
+- 👤 Recruiter & Candidate Authentication
 - 📄 Resume Upload
-- 💼 Job Posting
+- 💼 Job Posting & Management
 - ❤️ Save Jobs
-- 🔍 Search & Filter
+- 🔍 Search & Filter Jobs
 - 📊 Recruiter Dashboard
-- 📱 Responsive Design
+- 📱 Responsive User Interface
 
-### 🛠 Tech Stack
-
-- React
-- Redux Toolkit
-- TypeScript
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
+**Tech Stack:** React, Redux Toolkit, TypeScript, Node.js, Express.js, MongoDB, JWT.
 
 ---
 
 ## 🛒 E-Commerce Platform
 
-### ✨ Features
+A full-stack e-commerce application with product management, shopping functionality and administrative features.
 
-- Authentication
-- Product Listing
-- Shopping Cart
-- Checkout
-- Admin Dashboard
-- Order Management
+**Features:**
+- 🔐 User Authentication
+- 🛍️ Product Listing & Management
+- 🛒 Shopping Cart
+- 💳 Checkout
+- 📦 Order Management
+- ⚙️ Admin Dashboard
 
-### 🛠 Tech Stack
-
-- React
-- Node.js
-- Express
-- MongoDB
-- JWT
+**Tech Stack:** React, Node.js, Express.js, MongoDB, JWT.
 
 ---
 
-# 🔥 GitHub Streak
+# 📊 GitHub Statistics
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Rohanyadav143&theme=github-dark-blue&hide_border=true"/>
-
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohanyadav143&theme=github-dark-blue&hide_border=true"/>
 </p>
 
 ---
@@ -158,9 +137,7 @@ A modern full-stack Job Portal where recruiters and candidates can connect.
 # 📈 Contribution Graph
 
 <p align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohanyadav143&theme=github-dark"/>
-
 </p>
 
 ---
@@ -168,34 +145,51 @@ A modern full-stack Job Portal where recruiters and candidates can connect.
 # 🐍 Contribution Snake
 
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/Rohanyadav143/Rohanyadav143/output/github-contribution-grid-snake.svg" alt="Snake Animation"/>
-
+<img src="https://raw.githubusercontent.com/Rohanyadav143/Rohanyadav143/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
 </p>
 
 ---
 
-# 📊 LeetCode Stats
+# 🧠 LeetCode Statistics
 
 <p align="center">
-
 <img src="https://leetcard.jacoblin.cool/rohn1895?theme=dark&font=Fira+Code&ext=contest"/>
-
 </p>
 
 ---
 
-# 📈 GitHub Summary
+# 📊 GitHub Profile Summary
 
 <p align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohanyadav143&theme=github_dark"/>
-
 </p>
 
 ---
 
-# 🚀 Coding Profiles
+# 🏆 Achievements
+
+- 🧠 Solved **800+ DSA Problems** across multiple coding platforms.
+- 🏅 LeetCode Weekly Contest Rank: **427 / 36,305**.
+- 🏆 Sarkari Naukri Coding Contest Rank: **195 / 30,880**.
+- 💻 Built multiple MERN Stack applications.
+- 👨‍🏫 Mentoring learners in MERN Stack Development and DSA.
+- 🚀 Continuously improving problem-solving and development skills.
+
+---
+
+# 🎯 Current Goals
+
+- 🚀 Build more practical and production-ready MERN applications.
+- 🧠 Reach **1000+ DSA Problems Solved**.
+- 🤖 Explore AI integration with web applications.
+- 📚 Strengthen Core Computer Science Fundamentals.
+- 🌍 Contribute to Open Source Projects.
+- 💡 Improve backend development and system design knowledge.
+- 👨‍🏫 Help more students learn programming and problem-solving.
+
+---
+
+# 🌐 Coding Profiles
 
 <p align="center">
 
@@ -215,45 +209,7 @@ A modern full-stack Job Portal where recruiters and candidates can connect.
 
 ---
 
-# 🏅 Achievements
-
-- 🧠 Solved **800+ DSA Problems**
-- 🏆 Active on **LeetCode, GeeksforGeeks & HackerRank**
-- 💻 Built Multiple **Full Stack MERN Applications**
-- 🚀 Passionate about scalable Backend Development
-- 📚 Continuously learning **Cloud, DevOps & System Design**
-- 🤝 Open Source Enthusiast
-- ⚡ Strong problem-solving and debugging skills
-
----
-
-# 📚 Currently Learning
-
-```text
-✔ TypeScript
-✔ Redux Toolkit
-✔ Docker
-✔ Kubernetes
-✔ AWS
-✔ System Design
-✔ CI/CD
-✔ Design Patterns
-```
-
----
-
-# 🎯 2026 Goals
-
-- 🚀 Crack Software Engineer Role
-- 🌍 Contribute to Open Source
-- 🏆 Reach 1000+ DSA Problems
-- ☁️ Master AWS & Kubernetes
-- 📱 Build Production Ready MERN Applications
-- 🧠 Learn Advanced System Design
-
----
-
-# 🌐 Connect With Me
+# 🤝 Let's Connect
 
 <p align="center">
 
@@ -273,19 +229,18 @@ A modern full-stack Job Portal where recruiters and candidates can connect.
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://leetcode.com/u/rohn1895/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
 </p>
 
 ---
 
-# 💡 Fun Fact
+# 💡 A Little About Me
 
 ```text
-I enjoy solving complex problems, building scalable web applications,
-and continuously learning new technologies.
+I love turning ideas into applications,
+breaking complex problems into simple solutions,
+and sharing what I learn with others.
+
+Code. Learn. Teach. Repeat.
 ```
 
 ---
@@ -294,26 +249,16 @@ and continuously learning new technologies.
 
 <p align="center">
 
-> **"First, solve the problem. Then, write the code."**
->
-> — John Johnson
+**"First, solve the problem. Then, write the code."**
+
+— John Johnson
 
 </p>
 
 ---
 
-# ❤ Support
-
-If you like my projects, consider giving them a ⭐.
-
-It motivates me to build more awesome projects.
-
----
-
 <h3 align="center">
-
-⭐ Thanks for visiting my profile! ⭐
-
-Happy Coding 🚀
-
+⭐ Thanks for visiting my GitHub profile! ⭐
+<br/>
+Happy Coding! 🚀
 </h3>
